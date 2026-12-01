@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
+- [`0730ede`](https://github.com/liy77/mikasa/commit/0730ede57f2995e1bf844271d19461938f0fe670) Prefer src/ for Mikasa packages and harden mocidad transpile post-fixes.
 - [`95351b2`](https://github.com/liy77/mikasa/commit/95351b2760d41accdfd0d1ce68615ac833b88949) Ship func generics, richer wasm ABI, short-circuit &amp;&amp;/||, and LSP unused/undefined analysis.
 - [`37723ab`](https://github.com/liy77/mikasa/commit/37723ab91b729f3768c1b251f2bea9ab94423d00) Fit listen canvas to the CSS viewport on high-DPR phones.
 - [`99d761c`](https://github.com/liy77/mikasa/commit/99d761c8f02efc987caab8ba98efa498ec79a171) Ship Astra branding, GUI Icon fallbacks, and mikasa format/check.
 - [`a836289`](https://github.com/liy77/mikasa/commit/a8362892bf0bee699ba376091126840fa6642bb1) Parse KSON through the LSON toolkit.
 - [`c9db951`](https://github.com/liy77/mikasa/commit/c9db95107df01f87a9d0aafbfcc4fe14c084651c) Make examples idiomatic Mikasa and auto-format interpolation args.
-- [`972e2f9`](https://github.com/liy77/mikasa/commit/972e2f9f0a7c1a09bfa000f17e07cc88cbae5a5c) Improve auto-borrow and add phantom T markers with run-time hints.
 <!-- MIKASA-RELEASE:END -->
 
 ---
