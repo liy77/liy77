@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`0730ede`](https://github.com/liy77/mikasa/commit/0730ede57f2995e1bf844271d19461938f0fe670) Prefer src/ for Mikasa packages and harden mocidad transpile post-fixes.
-- [`95351b2`](https://github.com/liy77/mikasa/commit/95351b2760d41accdfd0d1ce68615ac833b88949) Ship func generics, richer wasm ABI, short-circuit &amp;&amp;/||, and LSP unused/undefined analysis.
-- [`37723ab`](https://github.com/liy77/mikasa/commit/37723ab91b729f3768c1b251f2bea9ab94423d00) Fit listen canvas to the CSS viewport on high-DPR phones.
-- [`99d761c`](https://github.com/liy77/mikasa/commit/99d761c8f02efc987caab8ba98efa498ec79a171) Ship Astra branding, GUI Icon fallbacks, and mikasa format/check.
-- [`a836289`](https://github.com/liy77/mikasa/commit/a8362892bf0bee699ba376091126840fa6642bb1) Parse KSON through the LSON toolkit.
-- [`c9db951`](https://github.com/liy77/mikasa/commit/c9db95107df01f87a9d0aafbfcc4fe14c084651c) Make examples idiomatic Mikasa and auto-format interpolation args.
+- [`b707623`](https://github.com/liy77/mikasa/commit/b707623ddd57ac665a7148fb68b32dae19e58ec1) Prefer project Mocida checkout during MUI builds
+- [`76fa6fa`](https://github.com/liy77/mikasa/commit/76fa6fa7818dc669b68a31e0a5ba1a31ac776fa8) Fix repeatable toolchain install and duplicate imports
+- [`8bd8bbc`](https://github.com/liy77/mikasa/commit/8bd8bbcedce62f6e3c8eeac0794196233348e07f) Complete Mikasa naming migration
+- [`2fb8cb9`](https://github.com/liy77/mikasa/commit/2fb8cb9a39853f113b485c8da5b93b9b9bd37517) Expand Astra Rust interop, reflection, diagnostics and LSP; add docs and assets
+- [`80212e7`](https://github.com/liy77/mikasa/commit/80212e7959c1523659ca30a58a43f6beed3acf85) test(parser): expect __mika_show for interpolated println
+- [`cd1cfea`](https://github.com/liy77/mikasa/commit/cd1cfea0da9b4783cdf7ab4ee8a011850ff3a8ed) ci: install wasm32 target for astra language suite
 <!-- MIKASA-RELEASE:END -->
 
 ---
