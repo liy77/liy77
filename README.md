@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
+- [`56b5eb7`](https://github.com/liy77/mikasa/commit/56b5eb792251e2c4331befd87c69d46c2f650088) Stage locked host rebuilds as .new and add copper-installer GUI sources.
+- [`6a299ae`](https://github.com/liy77/mikasa/commit/6a299aebace5c9d0a78411f34c75d66c167510b4) Remove unused source_dir_has_mikasa helper.
+- [`ae97bbe`](https://github.com/liy77/mikasa/commit/ae97bbef3f28f9fa79d3bd4b54b558f7b20f643d) Stage host binary as .new when the live exe is locked.
 - [`e4212df`](https://github.com/liy77/mikasa/commit/e4212df9047b4b58f6365a239bfe0d6f21f8b6c5) Expand Mikasa module transpile for src/ layouts and hand-written Rust modules.
 - [`b707623`](https://github.com/liy77/mikasa/commit/b707623ddd57ac665a7148fb68b32dae19e58ec1) Prefer project Mocida checkout during MUI builds
 - [`76fa6fa`](https://github.com/liy77/mikasa/commit/76fa6fa7818dc669b68a31e0a5ba1a31ac776fa8) Fix repeatable toolchain install and duplicate imports
-- [`8bd8bbc`](https://github.com/liy77/mikasa/commit/8bd8bbcedce62f6e3c8eeac0794196233348e07f) Complete Mikasa naming migration
-- [`2fb8cb9`](https://github.com/liy77/mikasa/commit/2fb8cb9a39853f113b485c8da5b93b9b9bd37517) Expand Astra Rust interop, reflection, diagnostics and LSP; add docs and assets
-- [`80212e7`](https://github.com/liy77/mikasa/commit/80212e7959c1523659ca30a58a43f6beed3acf85) test(parser): expect __mika_show for interpolated println
 <!-- MIKASA-RELEASE:END -->
 
 ---
