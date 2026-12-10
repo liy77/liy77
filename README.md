@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`56b5eb7`](https://github.com/liy77/mikasa/commit/56b5eb792251e2c4331befd87c69d46c2f650088) Stage locked host rebuilds as .new and add copper-installer GUI sources.
-- [`6a299ae`](https://github.com/liy77/mikasa/commit/6a299aebace5c9d0a78411f34c75d66c167510b4) Remove unused source_dir_has_mikasa helper.
-- [`ae97bbe`](https://github.com/liy77/mikasa/commit/ae97bbef3f28f9fa79d3bd4b54b558f7b20f643d) Stage host binary as .new when the live exe is locked.
-- [`e4212df`](https://github.com/liy77/mikasa/commit/e4212df9047b4b58f6365a239bfe0d6f21f8b6c5) Expand Mikasa module transpile for src/ layouts and hand-written Rust modules.
-- [`b707623`](https://github.com/liy77/mikasa/commit/b707623ddd57ac665a7148fb68b32dae19e58ec1) Prefer project Mocida checkout during MUI builds
-- [`76fa6fa`](https://github.com/liy77/mikasa/commit/76fa6fa7818dc669b68a31e0a5ba1a31ac776fa8) Fix repeatable toolchain install and duplicate imports
+- [`366b947`](https://github.com/liy77/mikasa/commit/366b947edc6847467c0a8cfd3bd836f2d705bc8c) chore: ignore local mocida sibling checkouts
+- [`0c917c3`](https://github.com/liy77/mikasa/commit/0c917c37f6520902a2cd2e4677a049423c02da4d) feat(astra-gui): register app assets/icons for hosted .mika UIs
+- [`1c7b2d6`](https://github.com/liy77/mikasa/commit/1c7b2d66045d2188cc0182766802a657bb68677b) fix(astra-gui): prefer Cascadia Mono / JetBrains in font search
+- [`3760a0a`](https://github.com/liy77/mikasa/commit/3760a0a5d1687d409c58c863290b9bd9aeb51924) feat(astra-gui): static mocida/SDL3 link + MoonLight host
+- [`b489540`](https://github.com/liy77/mikasa/commit/b4895406c63e469654aaef294e942278f9b1b822) feat(astra-gui): host genérico interpreta backend.mika
+- [`08b90bf`](https://github.com/liy77/mikasa/commit/08b90bf71b85fe9deca766f265bc4ad3159671c6) feat(astra): argv, env, proc pipes, MUI handoff
 <!-- MIKASA-RELEASE:END -->
 
 ---
