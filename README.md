@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`a6166e6`](https://github.com/liy77/mikasa/commit/a6166e68d628706216189a467befef185e62aed2) Ship a transparent Mikasa logo without the cheek mark
-- [`8ddaac5`](https://github.com/liy77/mikasa/commit/8ddaac5d354cb967e1997ceda236677910532d45) Remove the Mikasa logo backdrop without changing the artwork
-- [`d351cb3`](https://github.com/liy77/mikasa/commit/d351cb318ecd4fa356fcd2a6ce3d4bb96cad126a) Restore the original Mikasa bird in dark mode
-- [`c8eef1c`](https://github.com/liy77/mikasa/commit/c8eef1c2beab275d291ea8e873c0a0369e7a5f13) Polish Mikasa Pages with automatic themes and syntax color
-- [`6842370`](https://github.com/liy77/mikasa/commit/684237084d5cd70c1c055b316bd1237c2fe56620) Build a public Mikasa documentation site for GitHub Pages
-- [`ed931ee`](https://github.com/liy77/mikasa/commit/ed931ee77baf9e4837e028494a28bc5d9b039231) Add portable Mikasa agent skills and safe CLI installer
+- [`bc646d9`](https://github.com/liy77/mikasa/commit/bc646d98a3b40e77c4853860bc4c3f263efbce23) Use canonical prefix return types for slice projections and examples
+- [`28eab71`](https://github.com/liy77/mikasa/commit/28eab719098c6d39929f12a831532ea25d5b21dc) Publish complete bilingual reference guides and class documentation
+- [`802ecb3`](https://github.com/liy77/mikasa/commit/802ecb3082049479198745cda3987d86bf328dd0) Support inline constructors and methods in generic Mikasa classes
+- [`393b742`](https://github.com/liy77/mikasa/commit/393b7428ac80e17a2c914738d2095756370782b0) Expand the Mikasa language guides with tested basics and scope cleanup
+- [`1493fa4`](https://github.com/liy77/mikasa/commit/1493fa4a7d8d5aa98a346d79f0fa524794d95a6e) Make Astra regression tests portable across checkout and host platforms
+- [`da2ab4c`](https://github.com/liy77/mikasa/commit/da2ab4c68d78671635fe15f4cb6d7d173f221aab) Show benchmark time savings as percentages
 <!-- MIKASA-RELEASE:END -->
 
 ---
