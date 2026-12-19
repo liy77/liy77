@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`7f705f7`](https://github.com/liy77/mikasa/commit/7f705f7cb6e2e44da93571dcbbc990422590fea9) Keep new language snippets keyboard-scrollable
-- [`2d3ae06`](https://github.com/liy77/mikasa/commit/2d3ae06c1c1e9cefc06299559b9fff2c56cc076d) Explain guard and Swift-like features in the bilingual docs
-- [`335a7dd`](https://github.com/liy77/mikasa/commit/335a7dd1ad6927c716d501350dac0bc250cdf2f6) Use the original transparent bird for the site and favicon
-- [`e8428d6`](https://github.com/liy77/mikasa/commit/e8428d6b9f0383bfbb2ef78371df7ced91dfb6ef) Show measured compile benchmarks on the Mikasa homepage
-- [`d2964c1`](https://github.com/liy77/mikasa/commit/d2964c10e9bc1de61fbd466dbe054126b3fa5b95) Build the current checkout to keep the new contract examples
-- [`81fbc63`](https://github.com/liy77/mikasa/commit/81fbc63c1a508a39455a96512cf351c0f9110b03) Show contract steps and failures in the bilingual Mikasa guide
+- [`95fa8d1`](https://github.com/liy77/mikasa/commit/95fa8d1bc1716c1e3e0a44075f4c38f0b19d49f7) Keep hosted compatibility profiles clean under CI Clippy
+- [`1f59ecd`](https://github.com/liy77/mikasa/commit/1f59ecd97d0965881879d897408952a1335778df) Document the shared JIT document and key-list budget
+- [`e8c7b1b`](https://github.com/liy77/mikasa/commit/e8c7b1bdf26ddc31369a0c9f14bce191917f1df0) Exercise JSON key failures with valid Mikasa named import syntax
+- [`09e2307`](https://github.com/liy77/mikasa/commit/09e2307a720e4c2552e52b92a421d65ff3089190) Allow typed object traversal through the hosted native JSON broker
+- [`795aa85`](https://github.com/liy77/mikasa/commit/795aa853d636a13bea5708b9da28751caab980dd) Link the shared runnable JSON projections fixture
+- [`e075e89`](https://github.com/liy77/mikasa/commit/e075e894f1a555584a478af8616373be5f2299db) Run typed JSON float and object key projections in ordinary JIT
 <!-- MIKASA-RELEASE:END -->
 
 ---
