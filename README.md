@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`bc646d9`](https://github.com/liy77/mikasa/commit/bc646d98a3b40e77c4853860bc4c3f263efbce23) Use canonical prefix return types for slice projections and examples
-- [`28eab71`](https://github.com/liy77/mikasa/commit/28eab719098c6d39929f12a831532ea25d5b21dc) Publish complete bilingual reference guides and class documentation
-- [`802ecb3`](https://github.com/liy77/mikasa/commit/802ecb3082049479198745cda3987d86bf328dd0) Support inline constructors and methods in generic Mikasa classes
-- [`393b742`](https://github.com/liy77/mikasa/commit/393b7428ac80e17a2c914738d2095756370782b0) Expand the Mikasa language guides with tested basics and scope cleanup
-- [`1493fa4`](https://github.com/liy77/mikasa/commit/1493fa4a7d8d5aa98a346d79f0fa524794d95a6e) Make Astra regression tests portable across checkout and host platforms
-- [`da2ab4c`](https://github.com/liy77/mikasa/commit/da2ab4c68d78671635fe15f4cb6d7d173f221aab) Show benchmark time savings as percentages
+- [`e6f8cd2`](https://github.com/liy77/mikasa/commit/e6f8cd2a08be6146306e63ce90dfdf5f4ee6d2e5) Document contracts and static verification on Mikasa Pages
+- [`688d3d5`](https://github.com/liy77/mikasa/commit/688d3d5385543319e12a9fdb6e7bda12f45b6869) Simplify contract token checks for Clippy
+- [`dbffeb3`](https://github.com/liy77/mikasa/commit/dbffeb33c8a7d087885ae2fe30b081d647bc7672) Check verifier totals with its full CLI wording
+- [`69aa925`](https://github.com/liy77/mikasa/commit/69aa92570b909e1ee228e8ca09a1eb3b7b62d78a) Integrate local type invariants with field snapshots and verify
+- [`f105fc3`](https://github.com/liy77/mikasa/commit/f105fc3454d3bd1a4e48a2892272d6936d1297dc) Reject field observations on invariant-bearing struct wrappers
+- [`1912f3a`](https://github.com/liy77/mikasa/commit/1912f3a565f460ef2cec6d6ab34120faac333e3b) Verify bounds before a usize index cast
 <!-- MIKASA-RELEASE:END -->
 
 ---
