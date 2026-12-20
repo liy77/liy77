@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`95fa8d1`](https://github.com/liy77/mikasa/commit/95fa8d1bc1716c1e3e0a44075f4c38f0b19d49f7) Keep hosted compatibility profiles clean under CI Clippy
-- [`1f59ecd`](https://github.com/liy77/mikasa/commit/1f59ecd97d0965881879d897408952a1335778df) Document the shared JIT document and key-list budget
-- [`e8c7b1b`](https://github.com/liy77/mikasa/commit/e8c7b1bdf26ddc31369a0c9f14bce191917f1df0) Exercise JSON key failures with valid Mikasa named import syntax
-- [`09e2307`](https://github.com/liy77/mikasa/commit/09e2307a720e4c2552e52b92a421d65ff3089190) Allow typed object traversal through the hosted native JSON broker
-- [`795aa85`](https://github.com/liy77/mikasa/commit/795aa853d636a13bea5708b9da28751caab980dd) Link the shared runnable JSON projections fixture
-- [`e075e89`](https://github.com/liy77/mikasa/commit/e075e894f1a555584a478af8616373be5f2299db) Run typed JSON float and object key projections in ordinary JIT
+- [`18ade45`](https://github.com/liy77/mikasa/commit/18ade456018ff6b4966fa668d75b8e9bb8c39855) Test standalone string concatenation as supported native code
+- [`91c4ddc`](https://github.com/liy77/mikasa/commit/91c4ddc79f594009d68570592b028d266e654fa8) Pin standalone and checked JSON pointer behavior against a shared corpus
+- [`202f0f8`](https://github.com/liy77/mikasa/commit/202f0f8c7d75301df270c7264a7316ab012af654) Record the generated Rust standalone CSV fixture check
+- [`1b3d3ec`](https://github.com/liy77/mikasa/commit/1b3d3ec07508c38fde9bc985e275868f7f76f502) Keep portable CSV offsets compatible with generated Rust indexing
+- [`c5f989c`](https://github.com/liy77/mikasa/commit/c5f989c917b23ae49317aaeaa50062abb8e9d3ba) Name the native UTF-8 entry point by its operation
+- [`416ecc7`](https://github.com/liy77/mikasa/commit/416ecc707e3ab7c48db965741bbff386c42001f4) Record the verified shared-source JSON and file checks
 <!-- MIKASA-RELEASE:END -->
 
 ---
