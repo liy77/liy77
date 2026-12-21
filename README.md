@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`18ade45`](https://github.com/liy77/mikasa/commit/18ade456018ff6b4966fa668d75b8e9bb8c39855) Test standalone string concatenation as supported native code
-- [`91c4ddc`](https://github.com/liy77/mikasa/commit/91c4ddc79f594009d68570592b028d266e654fa8) Pin standalone and checked JSON pointer behavior against a shared corpus
-- [`202f0f8`](https://github.com/liy77/mikasa/commit/202f0f8c7d75301df270c7264a7316ab012af654) Record the generated Rust standalone CSV fixture check
-- [`1b3d3ec`](https://github.com/liy77/mikasa/commit/1b3d3ec07508c38fde9bc985e275868f7f76f502) Keep portable CSV offsets compatible with generated Rust indexing
-- [`c5f989c`](https://github.com/liy77/mikasa/commit/c5f989c917b23ae49317aaeaa50062abb8e9d3ba) Name the native UTF-8 entry point by its operation
-- [`416ecc7`](https://github.com/liy77/mikasa/commit/416ecc707e3ab7c48db965741bbff386c42001f4) Record the verified shared-source JSON and file checks
+- [`bcb20aa`](https://github.com/liy77/mikasa/commit/bcb20aa77954acd492a3a075fa560b24d0927602) Check CSV assignments consistently in tail position
+- [`a5fca7a`](https://github.com/liy77/mikasa/commit/a5fca7af7ac468c21360596cf436276c1d714a83) Accept portable string conversion for CSV edits and guard table boundaries
+- [`cda536b`](https://github.com/liy77/mikasa/commit/cda536be83e530f92fdcd6ad74d902dbc07581c7) Lower local parsed CSV tables for standalone reads, edits and serialization
+- [`23f6982`](https://github.com/liy77/mikasa/commit/23f69827591f18964718a4821bc813b85c9e98c9) Keep the CSV example identical across generated Rust and Astra
+- [`0a5d2ca`](https://github.com/liy77/mikasa/commit/0a5d2caa55b3597f881eaf1f597c51b30c6e6428) Make the unlinked CSV template fail explicitly
+- [`8a4e3fd`](https://github.com/liy77/mikasa/commit/8a4e3fd685a32be74958a58cf03b65361c037733) Run csv_text normalization in standalone Astra on the shared CSV contract
 <!-- MIKASA-RELEASE:END -->
 
 ---
