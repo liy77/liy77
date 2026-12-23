@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`bcb20aa`](https://github.com/liy77/mikasa/commit/bcb20aa77954acd492a3a075fa560b24d0927602) Check CSV assignments consistently in tail position
-- [`a5fca7a`](https://github.com/liy77/mikasa/commit/a5fca7af7ac468c21360596cf436276c1d714a83) Accept portable string conversion for CSV edits and guard table boundaries
-- [`cda536b`](https://github.com/liy77/mikasa/commit/cda536be83e530f92fdcd6ad74d902dbc07581c7) Lower local parsed CSV tables for standalone reads, edits and serialization
-- [`23f6982`](https://github.com/liy77/mikasa/commit/23f69827591f18964718a4821bc813b85c9e98c9) Keep the CSV example identical across generated Rust and Astra
-- [`0a5d2ca`](https://github.com/liy77/mikasa/commit/0a5d2caa55b3597f881eaf1f597c51b30c6e6428) Make the unlinked CSV template fail explicitly
-- [`8a4e3fd`](https://github.com/liy77/mikasa/commit/8a4e3fd685a32be74958a58cf03b65361c037733) Run csv_text normalization in standalone Astra on the shared CSV contract
+- [`d840251`](https://github.com/liy77/mikasa/commit/d8402514e3d2d2af579ae7c7a84490c65626c5db) Highlight guard and defer as keywords
+- [`3e71a60`](https://github.com/liy77/mikasa/commit/3e71a60de15008969738289c0ca22183b7f39f17) Color site code samples and compare Mikasa with Rust
+- [`4b2d21d`](https://github.com/liy77/mikasa/commit/4b2d21d72c215878b5010249ad4ed9e85ecf9808) Serve staged WAV assets with their audio media type
+- [`b565226`](https://github.com/liy77/mikasa/commit/b565226472f6a0eea05ee4f84ad56ca9e0376b3f) Recover MUI component imports, anchor aliases and localized web boot
+- [`fbe885a`](https://github.com/liy77/mikasa/commit/fbe885a662bac76f4380fee1a8bf17d65705de17) Deploy documentation from main using GitHub Pages Actions
+- [`2aadcbd`](https://github.com/liy77/mikasa/commit/2aadcbd84b523b9134e838d0f4e20294c149040c) Restyle the Mikasa site and expand the public docs (#4)
 <!-- MIKASA-RELEASE:END -->
 
 ---
