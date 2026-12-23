@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`d840251`](https://github.com/liy77/mikasa/commit/d8402514e3d2d2af579ae7c7a84490c65626c5db) Highlight guard and defer as keywords
-- [`3e71a60`](https://github.com/liy77/mikasa/commit/3e71a60de15008969738289c0ca22183b7f39f17) Color site code samples and compare Mikasa with Rust
-- [`4b2d21d`](https://github.com/liy77/mikasa/commit/4b2d21d72c215878b5010249ad4ed9e85ecf9808) Serve staged WAV assets with their audio media type
-- [`b565226`](https://github.com/liy77/mikasa/commit/b565226472f6a0eea05ee4f84ad56ca9e0376b3f) Recover MUI component imports, anchor aliases and localized web boot
-- [`fbe885a`](https://github.com/liy77/mikasa/commit/fbe885a662bac76f4380fee1a8bf17d65705de17) Deploy documentation from main using GitHub Pages Actions
-- [`2aadcbd`](https://github.com/liy77/mikasa/commit/2aadcbd84b523b9134e838d0f4e20294c149040c) Restyle the Mikasa site and expand the public docs (#4)
+- [`2cd58f5`](https://github.com/liy77/mikasa/commit/2cd58f5ae24eb06a2deb5ce561bbacd4cada732d) Retrigger CI after the cancelled macOS test suite
+- [`825911b`](https://github.com/liy77/mikasa/commit/825911bc691eb85eff8ebc2ae9bcc1d22033f4f2) Retrigger CI after cancelled Apple release builds
+- [`cf8b8f2`](https://github.com/liy77/mikasa/commit/cf8b8f2b94fe62fd65c6d24ad1a96250f54f3c94) Retrigger CI after the cancelled macOS build
+- [`313c77e`](https://github.com/liy77/mikasa/commit/313c77e354dc35b54c9134db24fb93e264861504) Use English in canonical Mikasa guides
+- [`fea697e`](https://github.com/liy77/mikasa/commit/fea697e5578290b5ba032cbe213814709272a12e) Use English in bootstrap and repository contributor guides
+- [`9fb1e13`](https://github.com/liy77/mikasa/commit/9fb1e13100b08cb56bdcfc45cb19a1e8b40ef1a1) Standardize canonical Astra guides in English
 <!-- MIKASA-RELEASE:END -->
 
 ---
