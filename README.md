@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`5da97be`](https://github.com/liy77/mikasa/commit/5da97be611580faa06304206f9f40edeff53ad87) Reflow mobile documentation with accessible guide and outline disclosures
-- [`225362c`](https://github.com/liy77/mikasa/commit/225362c16819a4bea7251c6c8de1bf3f699f38aa) Version the entire Pages asset graph to prevent stale animation and layout
-- [`1e79b48`](https://github.com/liy77/mikasa/commit/1e79b4853c670e93351e554212d1d85a3aba4467) Refine dove plumage and scarf fit; pad code cards and add language marks
-- [`62e4d2a`](https://github.com/liy77/mikasa/commit/62e4d2a71207593a17bf0cdc6480775579982348) Build Mikasa and the guides with MocidaUI, animate a Blender dove and refine search and charts
-- [`5ef57b2`](https://github.com/liy77/mikasa/commit/5ef57b2f6580e6f9aa117c20d288a9a63d112891) Build the Mikasa home page and bilingual guide navigation with MocidaUI
-- [`2cd58f5`](https://github.com/liy77/mikasa/commit/2cd58f5ae24eb06a2deb5ce561bbacd4cada732d) Retrigger CI after the cancelled macOS test suite
+- [`07da20c`](https://github.com/liy77/mikasa/commit/07da20c969e239ff9cdfc1cb2434442cbb202987) test: model comparison selectors in existing site DOM fixtures
+- [`574db78`](https://github.com/liy77/mikasa/commit/574db78bc4e7091642724a0bf0dea443f808a0de) Refresh native tutorials around Buffer and object APIs
+- [`1189467`](https://github.com/liy77/mikasa/commit/1189467634e0875f681d9225fe0de30d2d8b1671) Add accessible interactive library comparisons with Rust
+- [`b4959d3`](https://github.com/liy77/mikasa/commit/b4959d3115cb7a3aa20f24245747c489c4078ec5) feat: add native event emitters and per-WebSocket event subscriptions
+- [`2190c45`](https://github.com/liy77/mikasa/commit/2190c454a954d1cde4c7041463c1debddd5a3c4e) fix: use static backend test list for network classes
+- [`c9f0bac`](https://github.com/liy77/mikasa/commit/c9f0bacde7abd104e489cd10deb27416f53fc77e) Highlight Mikasa string interpolation expressions without changing literal text
 <!-- MIKASA-RELEASE:END -->
 
 ---
