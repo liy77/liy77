@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
+- [`5da97be`](https://github.com/liy77/mikasa/commit/5da97be611580faa06304206f9f40edeff53ad87) Reflow mobile documentation with accessible guide and outline disclosures
+- [`225362c`](https://github.com/liy77/mikasa/commit/225362c16819a4bea7251c6c8de1bf3f699f38aa) Version the entire Pages asset graph to prevent stale animation and layout
+- [`1e79b48`](https://github.com/liy77/mikasa/commit/1e79b4853c670e93351e554212d1d85a3aba4467) Refine dove plumage and scarf fit; pad code cards and add language marks
+- [`62e4d2a`](https://github.com/liy77/mikasa/commit/62e4d2a71207593a17bf0cdc6480775579982348) Build Mikasa and the guides with MocidaUI, animate a Blender dove and refine search and charts
+- [`5ef57b2`](https://github.com/liy77/mikasa/commit/5ef57b2f6580e6f9aa117c20d288a9a63d112891) Build the Mikasa home page and bilingual guide navigation with MocidaUI
 - [`2cd58f5`](https://github.com/liy77/mikasa/commit/2cd58f5ae24eb06a2deb5ce561bbacd4cada732d) Retrigger CI after the cancelled macOS test suite
-- [`825911b`](https://github.com/liy77/mikasa/commit/825911bc691eb85eff8ebc2ae9bcc1d22033f4f2) Retrigger CI after cancelled Apple release builds
-- [`cf8b8f2`](https://github.com/liy77/mikasa/commit/cf8b8f2b94fe62fd65c6d24ad1a96250f54f3c94) Retrigger CI after the cancelled macOS build
-- [`313c77e`](https://github.com/liy77/mikasa/commit/313c77e354dc35b54c9134db24fb93e264861504) Use English in canonical Mikasa guides
-- [`fea697e`](https://github.com/liy77/mikasa/commit/fea697e5578290b5ba032cbe213814709272a12e) Use English in bootstrap and repository contributor guides
-- [`9fb1e13`](https://github.com/liy77/mikasa/commit/9fb1e13100b08cb56bdcfc45cb19a1e8b40ef1a1) Standardize canonical Astra guides in English
 <!-- MIKASA-RELEASE:END -->
 
 ---
