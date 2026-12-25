@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`a0b847a`](https://github.com/liy77/mikasa/commit/a0b847a22a5799970988fe449feed1cd970abc2f) Format Node-API CLI integration
-- [`ce979b4`](https://github.com/liy77/mikasa/commit/ce979b47fd530f975359605d46d658a14e7cc9b7) Consolidate all measured library, grep and historical benchmark sections
-- [`9431c60`](https://github.com/liy77/mikasa/commit/9431c60e4a81f55c012ee9e8fe9e14aaad32693e) Attach Node-API export types to Deno ES module resolution
-- [`aa4ea83`](https://github.com/liy77/mikasa/commit/aa4ea837a7408c8bd3b59ae07490443d2d5c8bc3) Keep canonical Node-API addon documentation synchronized
-- [`7efb5ea`](https://github.com/liy77/mikasa/commit/7efb5ea28ea19cb49c903083f8ad614278a6d7bc) Export checked Mikasa functions as real Node-API native addons
-- [`e47ade7`](https://github.com/liy77/mikasa/commit/e47ade710f4435d97c77043f08570f1c65e331c2) Archive hybrid JSON repeat and rejected thin LTO experiment
+- [`43e3130`](https://github.com/liy77/mikasa/commit/43e31301d568e2370d4d88f97547c7e606717124) Fix Windows installer smoke environment lookup
+- [`be32736`](https://github.com/liy77/mikasa/commit/be32736f31c060b7ce002b4b6ce19dceffec893e) Keep &amp;&amp; and || whole in MUI if conditions
+- [`bd96521`](https://github.com/liy77/mikasa/commit/bd965210c1f2d79188169698074fc8b514f486fd) Let native WebSocket clients send request headers such as Origin
+- [`09c76a8`](https://github.com/liy77/mikasa/commit/09c76a8833abddb4ce1ba82079c0ab60ebff4561) Migrate installer to hosted Mikasa native AOT with MocidaUI
+- [`c5867dd`](https://github.com/liy77/mikasa/commit/c5867dda409c8bbb48a684840b45f73c9b7c4a76) Add X25519, AES-GCM, HKDF and XEdDSA to native @data
+- [`fa2af72`](https://github.com/liy77/mikasa/commit/fa2af7238020cc61189d9f03ee1ae14ddf4998ce) Show only current Mikasa in benchmark comparisons
 <!-- MIKASA-RELEASE:END -->
 
 ---
