@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`43e3130`](https://github.com/liy77/mikasa/commit/43e31301d568e2370d4d88f97547c7e606717124) Fix Windows installer smoke environment lookup
-- [`be32736`](https://github.com/liy77/mikasa/commit/be32736f31c060b7ce002b4b6ce19dceffec893e) Keep &amp;&amp; and || whole in MUI if conditions
-- [`bd96521`](https://github.com/liy77/mikasa/commit/bd965210c1f2d79188169698074fc8b514f486fd) Let native WebSocket clients send request headers such as Origin
-- [`09c76a8`](https://github.com/liy77/mikasa/commit/09c76a8833abddb4ce1ba82079c0ab60ebff4561) Migrate installer to hosted Mikasa native AOT with MocidaUI
-- [`c5867dd`](https://github.com/liy77/mikasa/commit/c5867dda409c8bbb48a684840b45f73c9b7c4a76) Add X25519, AES-GCM, HKDF and XEdDSA to native @data
-- [`fa2af72`](https://github.com/liy77/mikasa/commit/fa2af7238020cc61189d9f03ee1ae14ddf4998ce) Show only current Mikasa in benchmark comparisons
+- [`f8f6d7a`](https://github.com/liy77/mikasa/commit/f8f6d7a858cd4a20623198482cdfd7dd01b64cc1) uikit: find mui-signal-host under MOCIDA_RS_DIR and open relative files
+- [`1642f56`](https://github.com/liy77/mikasa/commit/1642f562c98b3c4140b84e5a6286ed12b7747a5a) Gate native deprecation tests and diagnose bounded browser navigation
+- [`b8baa22`](https://github.com/liy77/mikasa/commit/b8baa22b788a70ed6c63f1b0acde42e7bfa0832f) Add deprecation diagnostics, container metrics, Bitmap and typed native UIKit 3D
+- [`2b02aa8`](https://github.com/liy77/mikasa/commit/2b02aa809401ed7f9b4cf9bf004d3841be0e194e) Cover offline Windows preparation with spaces in the project path
+- [`f46f3b4`](https://github.com/liy77/mikasa/commit/f46f3b4405abd5609beada0245a5708e400d4689) Expand native formatting, container and image libraries; harden JIT and Rust adapters
+- [`aae5a38`](https://github.com/liy77/mikasa/commit/aae5a38762616ce1e845376d7e3af2f50f8c4600) Add declarative project preparation, crate imports, verified CLI examples and benchmark previews
 <!-- MIKASA-RELEASE:END -->
 
 ---
