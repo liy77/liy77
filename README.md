@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`07da20c`](https://github.com/liy77/mikasa/commit/07da20c969e239ff9cdfc1cb2434442cbb202987) test: model comparison selectors in existing site DOM fixtures
-- [`574db78`](https://github.com/liy77/mikasa/commit/574db78bc4e7091642724a0bf0dea443f808a0de) Refresh native tutorials around Buffer and object APIs
-- [`1189467`](https://github.com/liy77/mikasa/commit/1189467634e0875f681d9225fe0de30d2d8b1671) Add accessible interactive library comparisons with Rust
-- [`b4959d3`](https://github.com/liy77/mikasa/commit/b4959d3115cb7a3aa20f24245747c489c4078ec5) feat: add native event emitters and per-WebSocket event subscriptions
-- [`2190c45`](https://github.com/liy77/mikasa/commit/2190c454a954d1cde4c7041463c1debddd5a3c4e) fix: use static backend test list for network classes
-- [`c9f0bac`](https://github.com/liy77/mikasa/commit/c9f0bacde7abd104e489cd10deb27416f53fc77e) Highlight Mikasa string interpolation expressions without changing literal text
+- [`a0b847a`](https://github.com/liy77/mikasa/commit/a0b847a22a5799970988fe449feed1cd970abc2f) Format Node-API CLI integration
+- [`ce979b4`](https://github.com/liy77/mikasa/commit/ce979b47fd530f975359605d46d658a14e7cc9b7) Consolidate all measured library, grep and historical benchmark sections
+- [`9431c60`](https://github.com/liy77/mikasa/commit/9431c60e4a81f55c012ee9e8fe9e14aaad32693e) Attach Node-API export types to Deno ES module resolution
+- [`aa4ea83`](https://github.com/liy77/mikasa/commit/aa4ea837a7408c8bd3b59ae07490443d2d5c8bc3) Keep canonical Node-API addon documentation synchronized
+- [`7efb5ea`](https://github.com/liy77/mikasa/commit/7efb5ea28ea19cb49c903083f8ad614278a6d7bc) Export checked Mikasa functions as real Node-API native addons
+- [`e47ade7`](https://github.com/liy77/mikasa/commit/e47ade710f4435d97c77043f08570f1c65e331c2) Archive hybrid JSON repeat and rejected thin LTO experiment
 <!-- MIKASA-RELEASE:END -->
 
 ---
