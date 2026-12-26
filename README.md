@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
+- [`a3bb0f2`](https://github.com/liy77/mikasa/commit/a3bb0f21f9fa0330b458dbaa6dd2a695d63daac6) Test real standalone OS I/O at the expanded bank boundary
+- [`ed1c7f5`](https://github.com/liy77/mikasa/commit/ed1c7f5f37b3946aef76c158a7a90d5cfae0e5fb) Restore expanded native bank parity and resident stdin readiness
+- [`a7cb975`](https://github.com/liy77/mikasa/commit/a7cb9751fad04781a4f23ed9de84b5537248815e) Keep resident native services running and let stdin be polled
 - [`403fe7b`](https://github.com/liy77/mikasa/commit/403fe7b878b227d130038feea5ed1b3e3e1a46f4) Frame and drain the AI redirect regression fixture
 - [`2c1ef32`](https://github.com/liy77/mikasa/commit/2c1ef32e902adc06b5b1dea4a01bbe96010fb6c2) docs: show verified CLI example output throughout the site
 - [`22ec698`](https://github.com/liy77/mikasa/commit/22ec698c1ad52e3f9d007ed5b3f9a789c5558db2) mui-syntax: accept string literals with spaces in handler assignments
-- [`f8f6d7a`](https://github.com/liy77/mikasa/commit/f8f6d7a858cd4a20623198482cdfd7dd01b64cc1) uikit: find mui-signal-host under MOCIDA_RS_DIR and open relative files
-- [`1642f56`](https://github.com/liy77/mikasa/commit/1642f562c98b3c4140b84e5a6286ed12b7747a5a) Gate native deprecation tests and diagnose bounded browser navigation
-- [`b8baa22`](https://github.com/liy77/mikasa/commit/b8baa22b788a70ed6c63f1b0acde42e7bfa0832f) Add deprecation diagnostics, container metrics, Bitmap and typed native UIKit 3D
 <!-- MIKASA-RELEASE:END -->
 
 ---
