@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`a1ff141`](https://github.com/liy77/mikasa/commit/a1ff141e208f53e8e75fa4df4095c6a601d12d93) Test real standalone OS I/O at the expanded bank boundary
-- [`98af154`](https://github.com/liy77/mikasa/commit/98af15422db4e426577c3fa14af53bb99a1dccb0) Restore expanded native bank parity and resident stdin readiness
-- [`949bc58`](https://github.com/liy77/mikasa/commit/949bc586091dead63a3b452bb9dd07396908077e) Keep resident native services running and let stdin be polled
-- [`403fe7b`](https://github.com/liy77/mikasa/commit/403fe7b878b227d130038feea5ed1b3e3e1a46f4) Frame and drain the AI redirect regression fixture
-- [`2c1ef32`](https://github.com/liy77/mikasa/commit/2c1ef32e902adc06b5b1dea4a01bbe96010fb6c2) docs: show verified CLI example output throughout the site
-- [`22ec698`](https://github.com/liy77/mikasa/commit/22ec698c1ad52e3f9d007ed5b3f9a789c5558db2) mui-syntax: accept string literals with spaces in handler assignments
+- [`7a9df08`](https://github.com/liy77/mikasa/commit/7a9df08e1f58353541f2dd645f52622110b2e058) Resolve native service lint failures and isolate concurrent CLI test directories
+- [`afb40f4`](https://github.com/liy77/mikasa/commit/afb40f489d5ec35840f2cbbf90ebe3c8636690e4) Publish verified HTTP measurements for Astra VM, native AOT and peer clients
+- [`a7a6595`](https://github.com/liy77/mikasa/commit/a7a65955e4d32ebd05e76e931b07df66337e3592) Accelerate Astra HTTP calls and benchmark the interpreter and native ELF guests
+- [`2221620`](https://github.com/liy77/mikasa/commit/2221620ea99d58f81542f88bc40801c4d26b27eb) Document HTTP methods and type links, benchmark Precise and Astra against Blood, libcurl and Python
+- [`48fb111`](https://github.com/liy77/mikasa/commit/48fb111a631c753b2735f672e557015f18a5a601) Pool synchronous HTTP/1 reads, preserve streaming reuse and expose HTTP helpers
+- [`49e3b08`](https://github.com/liy77/mikasa/commit/49e3b088b0440468abdf4548bb851763701f5f0e) Index loader-only service contracts and verify geometry exports
 <!-- MIKASA-RELEASE:END -->
 
 ---
