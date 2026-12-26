@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
+- [`403fe7b`](https://github.com/liy77/mikasa/commit/403fe7b878b227d130038feea5ed1b3e3e1a46f4) Frame and drain the AI redirect regression fixture
+- [`2c1ef32`](https://github.com/liy77/mikasa/commit/2c1ef32e902adc06b5b1dea4a01bbe96010fb6c2) docs: show verified CLI example output throughout the site
+- [`22ec698`](https://github.com/liy77/mikasa/commit/22ec698c1ad52e3f9d007ed5b3f9a789c5558db2) mui-syntax: accept string literals with spaces in handler assignments
 - [`f8f6d7a`](https://github.com/liy77/mikasa/commit/f8f6d7a858cd4a20623198482cdfd7dd01b64cc1) uikit: find mui-signal-host under MOCIDA_RS_DIR and open relative files
 - [`1642f56`](https://github.com/liy77/mikasa/commit/1642f562c98b3c4140b84e5a6286ed12b7747a5a) Gate native deprecation tests and diagnose bounded browser navigation
 - [`b8baa22`](https://github.com/liy77/mikasa/commit/b8baa22b788a70ed6c63f1b0acde42e7bfa0832f) Add deprecation diagnostics, container metrics, Bitmap and typed native UIKit 3D
-- [`2b02aa8`](https://github.com/liy77/mikasa/commit/2b02aa809401ed7f9b4cf9bf004d3841be0e194e) Cover offline Windows preparation with spaces in the project path
-- [`f46f3b4`](https://github.com/liy77/mikasa/commit/f46f3b4405abd5609beada0245a5708e400d4689) Expand native formatting, container and image libraries; harden JIT and Rust adapters
-- [`aae5a38`](https://github.com/liy77/mikasa/commit/aae5a38762616ce1e845376d7e3af2f50f8c4600) Add declarative project preparation, crate imports, verified CLI examples and benchmark previews
 <!-- MIKASA-RELEASE:END -->
 
 ---
