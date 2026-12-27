@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`df1f921`](https://github.com/liy77/mikasa/commit/df1f9219093f844eeb84c3fb953c9d4e4ffe6478) build --backend native: pack an app with its window host, jobs and icon into one program
-- [`01a35a5`](https://github.com/liy77/mikasa/commit/01a35a5e411e517af2a761d6ec252e54555762fd) Keep the three copies of the C guide equal, and clippy and rustfmt clean
-- [`b00202b`](https://github.com/liy77/mikasa/commit/b00202ba205d1a489adcbb951ede1eb1aeb4e3f3) astra FILE runs in the VM, mikasa FILE in native AOT, and --jit is an option of both
-- [`1f2f089`](https://github.com/liy77/mikasa/commit/1f2f089aa7c7074dfad6463720fa50de36132067) Constants, let and full match on VM and AOT; the whole jq language, grep context and sed ranges
-- [`5fab84a`](https://github.com/liy77/mikasa/commit/5fab84ade55fd13530b601ae909e60aae40da679) Call any C function from native AOT: mixed arguments, pointers, structs, text, callbacks and system libraries
-- [`d517fd8`](https://github.com/liy77/mikasa/commit/d517fd85cb95eb11f6771a94ec098f8bb01df7fb) Keep compiled images of mikasa run and read zlib ranges as one stream
+- [`cb616c1`](https://github.com/liy77/mikasa/commit/cb616c1ac26f44dbd4b7c4f9b7947bf94d7c02f5) Run pure Fx programs as standalone native executables without task services
+- [`7dd5660`](https://github.com/liy77/mikasa/commit/7dd5660c035fec67b1adefcd2e1dd59df634bbd9) Specialize generic @effect plans and captured Mikasa closures across Astra and Rust
+- [`f4cb8c2`](https://github.com/liy77/mikasa/commit/f4cb8c24253c45208fdf455e58c713de4222f5d9) Edit files in place with mikasa sed -i
+- [`c06adbc`](https://github.com/liy77/mikasa/commit/c06adbc043a87f36fa885ea3d9fe8f81e93181f5) Take WebSocket messages of up to 32 MiB
+- [`9455143`](https://github.com/liy77/mikasa/commit/945514355d6bc0684995a2d87e164db5edf1bf2f) Replace the Effect TS bridge with native EffectRuntime sessions and keep the loading capsule horizontal
+- [`ff157c5`](https://github.com/liy77/mikasa/commit/ff157c52379522d6bd51d99a109be9ce4606e8cd) Expand @effect with 57 native operators, an interactive Effect 4 bridge and continuous rotation
 <!-- MIKASA-RELEASE:END -->
 
 ---
