@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`7a9df08`](https://github.com/liy77/mikasa/commit/7a9df08e1f58353541f2dd645f52622110b2e058) Resolve native service lint failures and isolate concurrent CLI test directories
-- [`afb40f4`](https://github.com/liy77/mikasa/commit/afb40f489d5ec35840f2cbbf90ebe3c8636690e4) Publish verified HTTP measurements for Astra VM, native AOT and peer clients
-- [`a7a6595`](https://github.com/liy77/mikasa/commit/a7a65955e4d32ebd05e76e931b07df66337e3592) Accelerate Astra HTTP calls and benchmark the interpreter and native ELF guests
-- [`2221620`](https://github.com/liy77/mikasa/commit/2221620ea99d58f81542f88bc40801c4d26b27eb) Document HTTP methods and type links, benchmark Precise and Astra against Blood, libcurl and Python
-- [`48fb111`](https://github.com/liy77/mikasa/commit/48fb111a631c753b2735f672e557015f18a5a601) Pool synchronous HTTP/1 reads, preserve streaming reuse and expose HTTP helpers
-- [`49e3b08`](https://github.com/liy77/mikasa/commit/49e3b088b0440468abdf4548bb851763701f5f0e) Index loader-only service contracts and verify geometry exports
+- [`df1f921`](https://github.com/liy77/mikasa/commit/df1f9219093f844eeb84c3fb953c9d4e4ffe6478) build --backend native: pack an app with its window host, jobs and icon into one program
+- [`01a35a5`](https://github.com/liy77/mikasa/commit/01a35a5e411e517af2a761d6ec252e54555762fd) Keep the three copies of the C guide equal, and clippy and rustfmt clean
+- [`b00202b`](https://github.com/liy77/mikasa/commit/b00202ba205d1a489adcbb951ede1eb1aeb4e3f3) astra FILE runs in the VM, mikasa FILE in native AOT, and --jit is an option of both
+- [`1f2f089`](https://github.com/liy77/mikasa/commit/1f2f089aa7c7074dfad6463720fa50de36132067) Constants, let and full match on VM and AOT; the whole jq language, grep context and sed ranges
+- [`5fab84a`](https://github.com/liy77/mikasa/commit/5fab84ade55fd13530b601ae909e60aae40da679) Call any C function from native AOT: mixed arguments, pointers, structs, text, callbacks and system libraries
+- [`d517fd8`](https://github.com/liy77/mikasa/commit/d517fd85cb95eb11f6771a94ec098f8bb01df7fb) Keep compiled images of mikasa run and read zlib ranges as one stream
 <!-- MIKASA-RELEASE:END -->
 
 ---
