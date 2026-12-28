@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
+- [`9805953`](https://github.com/liy77/mikasa/commit/980595309c46bff8f3dbc5ab43f8f49755f0e8ec) Bit operators, shifts and changing statics on VM, JIT and AOT; refuse Rust-order declarations
+- [`fc7f085`](https://github.com/liy77/mikasa/commit/fc7f0852e6ec6373c8d66de88748ce4557cf728c) Return captured Fx functions and plans and preserve structured Result payloads
 - [`cb616c1`](https://github.com/liy77/mikasa/commit/cb616c1ac26f44dbd4b7c4f9b7947bf94d7c02f5) Run pure Fx programs as standalone native executables without task services
 - [`7dd5660`](https://github.com/liy77/mikasa/commit/7dd5660c035fec67b1adefcd2e1dd59df634bbd9) Specialize generic @effect plans and captured Mikasa closures across Astra and Rust
 - [`f4cb8c2`](https://github.com/liy77/mikasa/commit/f4cb8c24253c45208fdf455e58c713de4222f5d9) Edit files in place with mikasa sed -i
 - [`c06adbc`](https://github.com/liy77/mikasa/commit/c06adbc043a87f36fa885ea3d9fe8f81e93181f5) Take WebSocket messages of up to 32 MiB
-- [`9455143`](https://github.com/liy77/mikasa/commit/945514355d6bc0684995a2d87e164db5edf1bf2f) Replace the Effect TS bridge with native EffectRuntime sessions and keep the loading capsule horizontal
-- [`ff157c5`](https://github.com/liy77/mikasa/commit/ff157c52379522d6bd51d99a109be9ce4606e8cd) Expand @effect with 57 native operators, an interactive Effect 4 bridge and continuous rotation
 <!-- MIKASA-RELEASE:END -->
 
 ---
