@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
+- [`af867f6`](https://github.com/liy77/mikasa/commit/af867f6dd76be9f4664a45cb338130c34bbe35e9) Add scoped graph collection and owned FxBox values to native Effect
+- [`5be4512`](https://github.com/liy77/mikasa/commit/5be4512ccfd7a562a3ad88ef1f6b7b8dba4779d0) Support recursive Fx callbacks, heap object graphs and nested Result payloads
+- [`003cd65`](https://github.com/liy77/mikasa/commit/003cd659f7c70370195af88fb7d8cc80c9f63013) Modules by name on VM, JIT and AOT: self, *, aliases, equal exports and cycles
+- [`d7a4472`](https://github.com/liy77/mikasa/commit/d7a447273a27384dc36335900db53e33d4d9abbc) Rust cfg attributes on VM, JIT and AOT
 - [`9805953`](https://github.com/liy77/mikasa/commit/980595309c46bff8f3dbc5ab43f8f49755f0e8ec) Bit operators, shifts and changing statics on VM, JIT and AOT; refuse Rust-order declarations
 - [`fc7f085`](https://github.com/liy77/mikasa/commit/fc7f0852e6ec6373c8d66de88748ce4557cf728c) Return captured Fx functions and plans and preserve structured Result payloads
-- [`cb616c1`](https://github.com/liy77/mikasa/commit/cb616c1ac26f44dbd4b7c4f9b7947bf94d7c02f5) Run pure Fx programs as standalone native executables without task services
-- [`7dd5660`](https://github.com/liy77/mikasa/commit/7dd5660c035fec67b1adefcd2e1dd59df634bbd9) Specialize generic @effect plans and captured Mikasa closures across Astra and Rust
-- [`f4cb8c2`](https://github.com/liy77/mikasa/commit/f4cb8c24253c45208fdf455e58c713de4222f5d9) Edit files in place with mikasa sed -i
-- [`c06adbc`](https://github.com/liy77/mikasa/commit/c06adbc043a87f36fa885ea3d9fe8f81e93181f5) Take WebSocket messages of up to 32 MiB
 <!-- MIKASA-RELEASE:END -->
 
 ---
