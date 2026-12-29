@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`0b189a1`](https://github.com/liy77/mikasa/commit/0b189a1a5a01f30c246d24041ab84d8261583568) Style UIKit examples and live preview for both themes and add interactive benchmark comparisons
-- [`8fc191c`](https://github.com/liy77/mikasa/commit/8fc191cf06baf2851506571b681680ab75b34fb8) Align Mikasa guides and Effect playground with the landing page across themes and screen sizes
-- [`0006819`](https://github.com/liy77/mikasa/commit/0006819e05fdb0136516f9a023945c3ec4884927) Expose validated request rate counters from streaming API responses
-- [`54a4a10`](https://github.com/liy77/mikasa/commit/54a4a10ca6d0b40a131acf76180ec07089cff8e2) Refresh Mikasa landing and link previews and add contextual guides to every Effect example
-- [`cd0a596`](https://github.com/liy77/mikasa/commit/cd0a5968086249588a455331876991fafc090bfe) Retire completed GPU batches without draining the compute queue
-- [`dbb7f24`](https://github.com/liy77/mikasa/commit/dbb7f24261d409bd7c64680cbbd30d1c7fe03ee2) Compile native programs to arm64 objects for iOS, macOS and Linux
+- [`35c164f`](https://github.com/liy77/mikasa/commit/35c164fd127745c210972a58177054336ffc8403) Share named atomics, synchronization, typed time, crypto and stream APIs across Mikasa backends
+- [`ceeb21b`](https://github.com/liy77/mikasa/commit/ceeb21bb1987499a896b7d2ade6d7bfa29090887) Fix six language server diagnostics from CI and apply workspace rustfmt
+- [`7d1c26e`](https://github.com/liy77/mikasa/commit/7d1c26e8bca067438865c0b12f1f93daa27ef165) Preserve module scopes when parsing managed AOT aliases
+- [`ec9ea26`](https://github.com/liy77/mikasa/commit/ec9ea26e32fc7900a0f362f60dd99e3f16dff8b7) Resolve managed AOT runtime imports separately from native aliases
+- [`f740c77`](https://github.com/liy77/mikasa/commit/f740c77257bb82268ca1e2cf2b693d058bf483c6) Share math kernels across Rust and Native, preserve scalar types and release GPU state before thread teardown
+- [`08b2a77`](https://github.com/liy77/mikasa/commit/08b2a77109c4e443ff3cbfb21ae0659b0def0c60) Read ordered JSON keys and decimal results in standalone Native and compare services across backends
 <!-- MIKASA-RELEASE:END -->
 
 ---
