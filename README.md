@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`35c164f`](https://github.com/liy77/mikasa/commit/35c164fd127745c210972a58177054336ffc8403) Share named atomics, synchronization, typed time, crypto and stream APIs across Mikasa backends
-- [`ceeb21b`](https://github.com/liy77/mikasa/commit/ceeb21bb1987499a896b7d2ade6d7bfa29090887) Fix six language server diagnostics from CI and apply workspace rustfmt
-- [`7d1c26e`](https://github.com/liy77/mikasa/commit/7d1c26e8bca067438865c0b12f1f93daa27ef165) Preserve module scopes when parsing managed AOT aliases
-- [`ec9ea26`](https://github.com/liy77/mikasa/commit/ec9ea26e32fc7900a0f362f60dd99e3f16dff8b7) Resolve managed AOT runtime imports separately from native aliases
-- [`f740c77`](https://github.com/liy77/mikasa/commit/f740c77257bb82268ca1e2cf2b693d058bf483c6) Share math kernels across Rust and Native, preserve scalar types and release GPU state before thread teardown
-- [`08b2a77`](https://github.com/liy77/mikasa/commit/08b2a77109c4e443ff3cbfb21ae0659b0def0c60) Read ordered JSON keys and decimal results in standalone Native and compare services across backends
+- [`7cab209`](https://github.com/liy77/mikasa/commit/7cab2092907119db23167cb1975a3e4e5a37557c) Keep managed examples in sync and preserve UTF-8 lookahead and statement boundaries
+- [`edf5b7d`](https://github.com/liy77/mikasa/commit/edf5b7d2095ee0184202f4c458c927b749f7d2f4) Consolidate loopback port publication, restart settings and container scratch space
+- [`712e2b6`](https://github.com/liy77/mikasa/commit/712e2b69fec9e627c146826100e898779e05349f) Bundle UiHost only with the managed UI runtime
+- [`e1ec6bf`](https://github.com/liy77/mikasa/commit/e1ec6bfb3a90ac90d48855585b728e414c22da8d) Preserve the pre-sync REPL prototype and standalone MessageUI branch in main history without replacing the current VM or vendoring the separate app
+- [`58518b4`](https://github.com/liy77/mikasa/commit/58518b403e2dfdfac3f78219705c45ed66f68b2f) Track barrier rounds with interior mutability and trim unused assembler constants
+- [`a88cb63`](https://github.com/liy77/mikasa/commit/a88cb63db23ed005b9e4906ed5ffc526b95cf080) Retain previous CI repairs and compiler snapshots without reintroducing duplicate adapter and arena methods
 <!-- MIKASA-RELEASE:END -->
 
 ---
