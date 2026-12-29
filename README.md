@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
-- [`af867f6`](https://github.com/liy77/mikasa/commit/af867f6dd76be9f4664a45cb338130c34bbe35e9) Add scoped graph collection and owned FxBox values to native Effect
-- [`5be4512`](https://github.com/liy77/mikasa/commit/5be4512ccfd7a562a3ad88ef1f6b7b8dba4779d0) Support recursive Fx callbacks, heap object graphs and nested Result payloads
-- [`003cd65`](https://github.com/liy77/mikasa/commit/003cd659f7c70370195af88fb7d8cc80c9f63013) Modules by name on VM, JIT and AOT: self, *, aliases, equal exports and cycles
-- [`d7a4472`](https://github.com/liy77/mikasa/commit/d7a447273a27384dc36335900db53e33d4d9abbc) Rust cfg attributes on VM, JIT and AOT
-- [`9805953`](https://github.com/liy77/mikasa/commit/980595309c46bff8f3dbc5ab43f8f49755f0e8ec) Bit operators, shifts and changing statics on VM, JIT and AOT; refuse Rust-order declarations
-- [`fc7f085`](https://github.com/liy77/mikasa/commit/fc7f0852e6ec6373c8d66de88748ce4557cf728c) Return captured Fx functions and plans and preserve structured Result payloads
+- [`0b189a1`](https://github.com/liy77/mikasa/commit/0b189a1a5a01f30c246d24041ab84d8261583568) Style UIKit examples and live preview for both themes and add interactive benchmark comparisons
+- [`8fc191c`](https://github.com/liy77/mikasa/commit/8fc191cf06baf2851506571b681680ab75b34fb8) Align Mikasa guides and Effect playground with the landing page across themes and screen sizes
+- [`0006819`](https://github.com/liy77/mikasa/commit/0006819e05fdb0136516f9a023945c3ec4884927) Expose validated request rate counters from streaming API responses
+- [`54a4a10`](https://github.com/liy77/mikasa/commit/54a4a10ca6d0b40a131acf76180ec07089cff8e2) Refresh Mikasa landing and link previews and add contextual guides to every Effect example
+- [`cd0a596`](https://github.com/liy77/mikasa/commit/cd0a5968086249588a455331876991fafc090bfe) Retire completed GPU batches without draining the compute queue
+- [`dbb7f24`](https://github.com/liy77/mikasa/commit/dbb7f24261d409bd7c64680cbbd30d1c7fe03ee2) Compile native programs to arm64 objects for iOS, macOS and Linux
 <!-- MIKASA-RELEASE:END -->
 
 ---
