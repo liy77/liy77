@@ -81,8 +81,8 @@ A language that transpiles to Rust. Astra interprets it instantly. Formerly Copp
 <img src="https://img.shields.io/badge/project-liy77%2Fmikasa-E10600?style=for-the-badge&logo=github&logoColor=white" alt="Mikasa project"/>
 </a>
 <!-- MIKASA-RELEASE-BADGE:START -->
-<a href="https://github.com/liy77/mikasa/releases/tag/v0.26.6">
-<img src="https://img.shields.io/badge/latest-v0.26.6-111111?style=for-the-badge" alt="Latest release"/>
+<a href="https://github.com/liy77/mikasa/releases/tag/v0.26.12">
+<img src="https://img.shields.io/badge/latest-v0.26.12-111111?style=for-the-badge" alt="Latest release"/>
 </a>
 <!-- MIKASA-RELEASE-BADGE:END -->
 <a href="https://github.com/liy77/mikasa/stargazers">
@@ -128,25 +128,25 @@ func main() {
 ## Latest release
 
 <!-- MIKASA-RELEASE:START -->
-### [v0.26.6](https://github.com/liy77/mikasa/releases/tag/v0.26.6)
+### [v0.26.12](https://github.com/liy77/mikasa/releases/tag/v0.26.12)
 
-<sub>Published 2026-06-03</sub>
+<sub>Published 2026-12-30</sub>
 
 **Release notes**
 
-- Copper language front-end (tokenizer, parser, LSP) + `cforge` compiler + `cstd` stdlib.
-- **MUI**: `cforge run x.mui` renders a declarative UI live; `cforge -c [-r] x.mui` lowers it to a native Rust crate (`mui-codegen`).
-- MUI components: reactive counter, `onKeyInput`, styling/anchors, components + cross-file imports, `app.bundle` assets, and **Video / WebView** (runtime + codegen) with cross-platform video corner `radius`.
-- VS Code extension for Copper + MUI, and a MUI-based GUI installer (no Tauri).
+- **Linux x86_64** — `*-linux-x86_64`
+- **Windows x86_64** — `*-windows-x86_64.exe`
+- **macOS Intel** — `*-macos-x86_64`
+- **macOS Apple Silicon** — `*-macos-arm64` (also `*-apple-aarch64`)
 
 **Commits in this release**
 
+- [`dc021be`](https://github.com/liy77/mikasa/commit/dc021be58c34921d4d75895a0aaff52373625d4c) Export SERVICE_BANK on Linux so the official release can build.
+- [`f16272c`](https://github.com/liy77/mikasa/commit/f16272c5fb38a9d64540182fc6ff38c8cd894387) Add hosted SQLite/Postgres, cat!, and automatic built-in library discovery.
 - [`564d9f8`](https://github.com/liy77/mikasa/commit/564d9f8a18dcd9afdfb8bbf48dc4db5ae1a11de2) Add native kernels and a linked UI host to managed AOT
 - [`6727dcf`](https://github.com/liy77/mikasa/commit/6727dcf94a2e24ddbaef0f81624b257673246add) Support scoped scroll, button and field actions with resolved control approval
 - [`533657f`](https://github.com/liy77/mikasa/commit/533657f0d71cbb8dfaf210f330e5c0e2fe813563) Reduce MUI import, component and style cloning
 - [`e4760e6`](https://github.com/liy77/mikasa/commit/e4760e6a9c6154f74e312f24b4294f1c9157fd8f) Share the native service byte bank, stage HTTP server calls in one buffer and cut MUI parsing allocations
-- [`f2a2748`](https://github.com/liy77/mikasa/commit/f2a274801b44b67a99748bf912097c84b26073c4) Expose a scoped embedded page transport in the @browser Rust host
-- [`7cab209`](https://github.com/liy77/mikasa/commit/7cab2092907119db23167cb1975a3e4e5a37557c) Keep managed examples in sync and preserve UTF-8 lookahead and statement boundaries
 <!-- MIKASA-RELEASE:END -->
 
 ---
