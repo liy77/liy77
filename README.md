@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
+- [`6727dcf`](https://github.com/liy77/mikasa/commit/6727dcf94a2e24ddbaef0f81624b257673246add) Support scoped scroll, button and field actions with resolved control approval
+- [`533657f`](https://github.com/liy77/mikasa/commit/533657f0d71cbb8dfaf210f330e5c0e2fe813563) Reduce MUI import, component and style cloning
+- [`e4760e6`](https://github.com/liy77/mikasa/commit/e4760e6a9c6154f74e312f24b4294f1c9157fd8f) Share the native service byte bank, stage HTTP server calls in one buffer and cut MUI parsing allocations
+- [`f2a2748`](https://github.com/liy77/mikasa/commit/f2a274801b44b67a99748bf912097c84b26073c4) Expose a scoped embedded page transport in the @browser Rust host
 - [`7cab209`](https://github.com/liy77/mikasa/commit/7cab2092907119db23167cb1975a3e4e5a37557c) Keep managed examples in sync and preserve UTF-8 lookahead and statement boundaries
 - [`edf5b7d`](https://github.com/liy77/mikasa/commit/edf5b7d2095ee0184202f4c458c927b749f7d2f4) Consolidate loopback port publication, restart settings and container scratch space
-- [`712e2b6`](https://github.com/liy77/mikasa/commit/712e2b69fec9e627c146826100e898779e05349f) Bundle UiHost only with the managed UI runtime
-- [`e1ec6bf`](https://github.com/liy77/mikasa/commit/e1ec6bfb3a90ac90d48855585b728e414c22da8d) Preserve the pre-sync REPL prototype and standalone MessageUI branch in main history without replacing the current VM or vendoring the separate app
-- [`58518b4`](https://github.com/liy77/mikasa/commit/58518b403e2dfdfac3f78219705c45ed66f68b2f) Track barrier rounds with interior mutability and trim unused assembler constants
-- [`a88cb63`](https://github.com/liy77/mikasa/commit/a88cb63db23ed005b9e4906ed5ffc526b95cf080) Retain previous CI repairs and compiler snapshots without reintroducing duplicate adapter and arena methods
 <!-- MIKASA-RELEASE:END -->
 
 ---
