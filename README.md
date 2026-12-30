@@ -141,12 +141,12 @@ func main() {
 
 **Commits in this release**
 
+- [`564d9f8`](https://github.com/liy77/mikasa/commit/564d9f8a18dcd9afdfb8bbf48dc4db5ae1a11de2) Add native kernels and a linked UI host to managed AOT
 - [`6727dcf`](https://github.com/liy77/mikasa/commit/6727dcf94a2e24ddbaef0f81624b257673246add) Support scoped scroll, button and field actions with resolved control approval
 - [`533657f`](https://github.com/liy77/mikasa/commit/533657f0d71cbb8dfaf210f330e5c0e2fe813563) Reduce MUI import, component and style cloning
 - [`e4760e6`](https://github.com/liy77/mikasa/commit/e4760e6a9c6154f74e312f24b4294f1c9157fd8f) Share the native service byte bank, stage HTTP server calls in one buffer and cut MUI parsing allocations
 - [`f2a2748`](https://github.com/liy77/mikasa/commit/f2a274801b44b67a99748bf912097c84b26073c4) Expose a scoped embedded page transport in the @browser Rust host
 - [`7cab209`](https://github.com/liy77/mikasa/commit/7cab2092907119db23167cb1975a3e4e5a37557c) Keep managed examples in sync and preserve UTF-8 lookahead and statement boundaries
-- [`edf5b7d`](https://github.com/liy77/mikasa/commit/edf5b7d2095ee0184202f4c458c927b749f7d2f4) Consolidate loopback port publication, restart settings and container scratch space
 <!-- MIKASA-RELEASE:END -->
 
 ---
