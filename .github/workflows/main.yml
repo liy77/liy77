@@ -136,14 +136,19 @@ jobs:
               print(f"Latest release refreshed ({tag}).")
           PY
 
-      - name: Commit when the release changed
+      - name: Redraw the pixel-art cards
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/pixel.py
+
+      - name: Commit when something changed
         run: |
-          if git diff --quiet -- README.md; then
+          if git diff --quiet -- README.md assets; then
             echo "Nothing to commit."
             exit 0
           fi
           git config user.name "liy77"
           git config user.email "73443391+liy77@users.noreply.github.com"
-          git add README.md
-          git commit -m "Refresh the latest Mikasa release."
+          git add README.md assets
+          git commit -m "Refresh the profile."
           git push

@@ -1,116 +1,32 @@
-<table>
-<tr>
-<td width="68%" valign="middle">
-
-# liy
-
-<img src="assets/brazil.png" width="28" alt="Flag of Brazil"/> **Brazilian developer**
-
-C/C++ · Rust · JavaScript · TypeScript · Java · Go
-
-I write [Mikasa](https://github.com/liy77/mikasa), a language that transpiles to Rust. Astra interprets it instantly.
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=E10600&center=false&vCenter=true&width=460&lines=C+and+C%2B%2B;Rust%2C+JavaScript%2C+TypeScript;Java+and+Go;Mikasa+%E2%86%92+Rust" alt="C and C++, Rust, JavaScript, TypeScript, Java, Go, Mikasa to Rust"/>
-
-</td>
-<td width="32%" align="center" valign="middle">
-
-<img src="assets/mikasa-ackerman.png" width="210" alt="Mikasa Ackerman"/>
-
-</td>
-</tr>
-</table>
-
----
-
 <div align="center">
 
-## Languages I work in
+<img src="assets/hero.svg" width="100%" alt="Liy - systems and language developer from São Paulo, Brazil. Open to opportunities."/>
+
+**C/C++ and Rust developer who builds the tools other developers use:**<br/>
+a [programming language](https://github.com/liy77/mikasa), a [native UI toolkit](https://github.com/liy77/mocida) and a [terminal IDE](https://github.com/liy77/openbuild).
+
+<img src="assets/stack.svg" width="100%" alt="Skills: C, C++, Rust, TypeScript, JavaScript, Go, Java, Python, compilers, LLVM, x86-64, Linux, Windows, Node.js, WebAssembly, WebGPU, SQLite, PostgreSQL, Git, GitHub Actions"/>
+
+### `> ls ~/projects --featured`
+
+<p>
+<a href="https://github.com/liy77/mikasa"><img src="assets/card-mikasa.svg" width="49%" alt="mikasa"/></a>
+<a href="https://github.com/liy77/openbuild"><img src="assets/card-openbuild.svg" width="49%" alt="openbuild"/></a>
+</p>
+<p>
+<a href="https://github.com/liy77/mocida"><img src="assets/card-mocida.svg" width="49%" alt="mocida"/></a>
+<a href="https://github.com/liy77/darkcord"><img src="assets/card-darkcord.svg" width="49%" alt="darkcord"/></a>
+</p>
+<p>
+<a href="https://github.com/liy77/httpcord"><img src="assets/card-httpcord.svg" width="49%" alt="httpcord"/></a>
+<a href="https://github.com/liy77/lson"><img src="assets/card-lson.svg" width="49%" alt="lson"/></a>
+</p>
+
+<img src="assets/stats.svg" width="100%" alt="GitHub statistics"/>
 
 </div>
 
-<table>
-<tr>
-<td align="center" width="50%" colspan="2">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="46" alt="C logo"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="46" alt="C++ logo"/>
-<br/><b>C / C++</b>
-<br/><sub>the languages I live in</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="46" alt="Rust logo"/>
-<br/><b>Rust</b>
-<br/><sub>Mikasa → Rust</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="46" alt="JavaScript logo"/>
-<br/><b>JavaScript</b>
-</td>
-</tr>
-<tr>
-<td align="center" width="25%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="46" alt="TypeScript logo"/>
-<br/><b>TypeScript</b>
-</td>
-<td align="center" width="25%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="46" alt="Java logo"/>
-<br/><b>Java</b>
-</td>
-<td align="center" width="50%" colspan="2">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="46" alt="Go logo"/>
-<br/><b>Go</b>
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-## The language
-
-<a href="https://github.com/liy77/mikasa">
-<img src="https://raw.githubusercontent.com/liy77/mikasa/master/editors/vscode/icons/mika-icon-dark.png" width="72" alt=".mika file icon"/>
-</a>
-
-### [Mikasa](https://github.com/liy77/mikasa)
-
-A language that transpiles to Rust. Astra interprets it instantly. Formerly Copper.
-
-<a href="https://github.com/liy77/mikasa">
-<img src="https://img.shields.io/badge/project-liy77%2Fmikasa-E10600?style=for-the-badge&logo=github&logoColor=white" alt="Mikasa project"/>
-</a>
-<!-- MIKASA-RELEASE-BADGE:START -->
-<a href="https://github.com/liy77/mikasa/releases/tag/v0.26.12">
-<img src="https://img.shields.io/badge/latest-v0.26.12-111111?style=for-the-badge" alt="Latest release"/>
-</a>
-<!-- MIKASA-RELEASE-BADGE:END -->
-<a href="https://github.com/liy77/mikasa/stargazers">
-<img src="https://img.shields.io/github/stars/liy77/mikasa?style=for-the-badge&color=E10600&logo=github" alt="Mikasa stars"/>
-</a>
-
-</div>
-
-<table>
-<tr>
-<td width="18%" align="center">
-<img src="https://raw.githubusercontent.com/liy77/mikasa/master/assets/mikasa.png" width="78" alt="Mikasa logo"/>
-</td>
-<td width="32%">
-<b>mikasa</b>
-<br/>Transpiles <code>.mika</code> to Rust.
-<br/><sub>Native speed after the first compile.</sub>
-</td>
-<td width="18%" align="center">
-<img src="https://raw.githubusercontent.com/liy77/mikasa/master/assets/astra-logo.png" width="78" alt="Astra logo"/>
-</td>
-<td width="32%">
-<b>astra</b>
-<br/>Interprets it instantly.
-<br/><sub>No compile step. Like python or node.</sub>
-</td>
-</tr>
-</table>
+### `> cat mikasa/hello.mika`
 
 ```mika
 import { trim } from mika
@@ -121,11 +37,15 @@ func main() {
 }
 ```
 
-`mikasa run file.mika` · `astra run file.mika`
+<details>
+<summary><b><code>&gt; mikasa --version</code></b> — latest release notes</summary>
+<br/>
 
----
-
-## Latest release
+<!-- MIKASA-RELEASE-BADGE:START -->
+<a href="https://github.com/liy77/mikasa/releases/tag/v0.26.12">
+<img src="https://img.shields.io/badge/latest-v0.26.12-111111?style=for-the-badge" alt="Latest release"/>
+</a>
+<!-- MIKASA-RELEASE-BADGE:END -->
 
 <!-- MIKASA-RELEASE:START -->
 ### [v0.26.12](https://github.com/liy77/mikasa/releases/tag/v0.26.12)
@@ -149,19 +69,14 @@ func main() {
 - [`e4760e6`](https://github.com/liy77/mikasa/commit/e4760e6a9c6154f74e312f24b4294f1c9157fd8f) Share the native service byte bank, stage HTTP server calls in one buffer and cut MUI parsing allocations
 <!-- MIKASA-RELEASE:END -->
 
----
+</details>
 
 <div align="center">
 
-## GitHub
+### `> ./contact.sh`
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=liy77&count_private=true&include_all_commits=true&show_icons=true&theme=dark&hide_border=true&show_owner=true&bg_color=070708&title_color=E10600&text_color=F4F4F5&icon_color=FFFFFF" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=liy77&layout=compact&hide_border=true&bg_color=070708&title_color=E10600&text_color=F4F4F5&langs_count=6" alt="Top languages"/>
+**Hiring or have an interesting project?** Let's talk.
 
-<img src="https://github-profile-trophy.vercel.app/?username=liy77&theme=dark&no-frame=true&no-bg=true&column=7&title=Followers,Stars,Commit,Repositories,PullRequest,Issues" alt="GitHub trophies"/>
-
-<img src="https://komarev.com/ghpvc/?username=liy77&style=flat-square&color=E10600&label=profile+views" alt="profile views"/>
-
-Copper is now Mikasa.
+[![Open an issue to reach me](https://img.shields.io/badge/REACH_ME-open_a_message-ff4d5a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/liy77/liy77/issues/new?title=Hello%20Liy)
 
 </div>
