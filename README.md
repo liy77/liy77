@@ -15,10 +15,6 @@ a [programming language](https://github.com/liy77/mikasa), a [native UI toolkit]
 </p>
 <p>
 <a href="https://github.com/liy77/mocida"><img src="assets/card-mocida.svg" width="49%" alt="mocida"/></a>
-<a href="https://github.com/liy77/darkcord"><img src="assets/card-darkcord.svg" width="49%" alt="darkcord"/></a>
-</p>
-<p>
-<a href="https://github.com/liy77/httpcord"><img src="assets/card-httpcord.svg" width="49%" alt="httpcord"/></a>
 <a href="https://github.com/liy77/lson"><img src="assets/card-lson.svg" width="49%" alt="lson"/></a>
 </p>
 
