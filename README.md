@@ -73,6 +73,6 @@ func main() {
 
 **Hiring or have an interesting project?** Let's talk.
 
-[![Open an issue to reach me](https://img.shields.io/badge/REACH_ME-open_a_message-ff4d5a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/liy77/liy77/issues/new?title=Hello%20Liy)
+[![Email me](https://img.shields.io/badge/EMAIL_ME-hcsbrian4056%40gmail.com-ff4d5a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hcsbrian4056@gmail.com)
 
 </div>
