@@ -191,7 +191,7 @@ def main():
     stack()
     cards({r["name"]: r["stargazers_count"] for r in own})
     stats([
-        (user["contributionsCollection"]["contributionCalendar"]["totalContributions"], "COMMITS & MORE/YR", GREEN),
+        (user["contributionsCollection"]["contributionCalendar"]["totalContributions"], "CONTRIBUTIONS", GREEN),
         (sum(r["stargazers_count"] for r in own), "STARS", YELLOW),
         (len(own), "OWN REPOS", CYAN),
         (user["followers"]["totalCount"], "FOLLOWERS", PINK),
